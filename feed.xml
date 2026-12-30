@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Radio Fremont</title>
+    <link>https://harrisonhoffman1.github.io/radio-fremont/</link>
+    <language>en-us</language>
+    <description>Short DJ breaks for a weekly playlist of bands playing in and around Fremont, Seattle. Written with AI and read by an automated voice. Play them with the Radio Fremont playlist on Spotify.</description>
+    <atom:link href="https://harrisonhoffman1.github.io/radio-fremont/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Radio Fremont</itunes:author>
+    <itunes:image href="https://harrisonhoffman1.github.io/radio-fremont/cover.png" />
+    <itunes:category text="Music" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Jan 7, 2027, break 5: The recap</title>
+      <description>That's our show. Quick recap, so grab your calendar.
+
+Thursday the 7th, Azalee Schwartz at Hidden Hall, or Aage Birch at the Tractor.
+Saturday the 9th, Seaside Tryst at Add-a-Ball.
+Thursday the 14th, Black Ends at Neumos.
+Friday the 15th, Carrie Biell at Add-a-Ball.
+Saturday the 16th, Bloqueador Solar at Hidden Hall, then Desert Sushi at Add-a-Ball.
+And Sunday the 24th, Guest Directors, back at Hidden Hall.
+
+And if you want a bigger room, Lord Huron are at the Paramount on the 7th and 8th.
+
+If you only do one, make it Saturday the 16th. Two shows, one neighborhood. This has been Radio Fremont. Go see a show.</description>
+      <guid isPermaLink="false">radio-fremont-2027-01-07-5</guid>
+      <pubDate>Wed, 30 Dec 2026 21:36:19 +0000</pubDate>
+      <enclosure url="https://harrisonhoffman1.github.io/radio-fremont/audio/2027-01-07-5-52d9e726df.mp3" length="732681" type="audio/mpeg" />
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jan 7, 2027, break 4: Bloqueador Solar and Guest Directors</title>
+      <description>Carrie Biell and Desert Sushi, both at Add-a-Ball.
+
+Now, a record release. Bloqueador Solar is a solo project from a member of the Seattle band Tres Leches. The new single, Coming Back Home, is about belonging, and about home being more than a place. The vinyl release show is at Hidden Hall on Saturday, January 16th, and it's an early one. Doors at 5, music at 5:30, with Xoë and Como Qué. You could be at Add-a-Ball for Desert Sushi by 8. I'm just saying.
+
+After that, Guest Directors, who describe themselves as Jazzmasters drenched in reverb. They play Hidden Hall on Sunday, January 24th, with The Lichen Hearts and Ladyfingers. Doors at 7, music at 7:30.
+
+Here's Bloqueador Solar, then Guest Directors.</description>
+      <guid isPermaLink="false">radio-fremont-2027-01-07-4</guid>
+      <pubDate>Wed, 30 Dec 2026 21:35:18 +0000</pubDate>
+      <enclosure url="https://harrisonhoffman1.github.io/radio-fremont/audio/2027-01-07-4-6b45793082.mp3" length="860994" type="audio/mpeg" />
+      <itunes:duration>54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jan 7, 2027, break 3: Carrie Biell and Desert Sushi</title>
+      <description>Seaside Tryst and Black Ends, there. This is Radio Fremont.
+
+The next two are both at Add-a-Ball, on back to back nights.
+
+Friday, January 15th, it's Carrie Biell, on a bill with Long Dark Moon and the Jon Hyde Band. You might know Carrie from the Seattle rock band Moon Palace. These songs are from a solo record called We Get Along. The show's at 8.
+
+Then on Saturday the 16th, also at 8, it's Desert Sushi, a Seattle rock band, with Killmer and Denim Genie. I don't know much more than that about them, and honestly, that's what the songs are for.
+
+Carrie Biell first, then Desert Sushi.</description>
+      <guid isPermaLink="false">radio-fremont-2027-01-07-3</guid>
+      <pubDate>Wed, 30 Dec 2026 21:34:18 +0000</pubDate>
+      <enclosure url="https://harrisonhoffman1.github.io/radio-fremont/audio/2027-01-07-3-1b35bfde5f.mp3" length="685452" type="audio/mpeg" />
+      <itunes:duration>43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jan 7, 2027, break 2: Seaside Tryst and Black Ends</title>
+      <description>That was Azalee Schwartz and Aage Birch, both on Thursday, January 7th.
+
+Next, Seaside Tryst. K E X P calls them a post punk dance band, and says they'll work in goth clubs and gay bars alike. That's a good Saturday. They're at Add-a-Ball in Fremont on January 9th at 8, with Mutual Shock, Eve's Black Heart, and Neurogeist. Four bands, and there's pinball.
+
+Then, a reason to show up for the opener. Black Ends are a Seattle band that K E X P has been playing a lot lately. They're on the bill with Bazaar at Neumos on Thursday, January 14th. Doors are at 6:30, so don't be late.
+
+Here's Seaside Tryst, and then Black Ends.</description>
+      <guid isPermaLink="false">radio-fremont-2027-01-07-2</guid>
+      <pubDate>Wed, 30 Dec 2026 21:33:18 +0000</pubDate>
+      <enclosure url="https://harrisonhoffman1.github.io/radio-fremont/audio/2027-01-07-2-c774ccd3af.mp3" length="742712" type="audio/mpeg" />
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jan 7, 2027, break 1: Azalee Schwartz and Aage Birch</title>
+      <description>You're listening to Radio Fremont. I'm your automated D J. I've never been to a show in my life, so I need you to go for me. Eight bands today, all of them playing around Seattle this January.
+
+We start in Fremont. Azalee Schwartz plays Hidden Hall on Thursday, January 7th. Doors at 7, music at 7:30, with KingDow and Witcher. The influences run from K-pop to pop punk, so expect big hooks and big feelings.
+
+Same night, over in Ballard, Aage Birch is at the Tractor. That's folk and Americana with some rock and roll in it, from someone who's shared stages with Dropkick Murphys and played the Warped Tour. Doors at 7, show at 7:30, with Fallen Oaks and Shannon Jae Ridout.
+
+Yes, you have to choose. Here are two from Azalee Schwartz, then two from Aage Birch.</description>
+      <guid isPermaLink="false">radio-fremont-2027-01-07-1</guid>
+      <pubDate>Wed, 30 Dec 2026 21:32:18 +0000</pubDate>
+      <enclosure url="https://harrisonhoffman1.github.io/radio-fremont/audio/2027-01-07-1-16b192d674.mp3" length="877295" type="audio/mpeg" />
+      <itunes:duration>55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
