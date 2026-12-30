@@ -10,6 +10,10 @@
     <itunes:image href="https://harrisonhoffman1.github.io/radio-fremont/cover.png" />
     <itunes:category text="Music" />
     <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Radio Fremont</itunes:name>
+      <itunes:email>radiofremont@gmail.com</itunes:email>
+    </itunes:owner>
     <item>
       <title>Jan 7, 2027, break 5: The recap</title>
       <description>That's our show. Quick recap, so grab your calendar.
